@@ -4,9 +4,16 @@ Taccuino A5 in Typst per il Percorso Senior della Sezione CNGEI di Torino.
 
 Il contenuto e il codice sorgente sono forniti come materiale non ufficiale.
 
-## Prerequisiti
+L'illustrazione di copertina è di GDJ, [Cowboys silhouette, sunset hike](https://pixabay.com/vectors/cowboys-silhouette-sunset-hike-8005806/), usata secondo la Pixabay Content License.
 
-- [Typst](https://typst.app/)
+## Setup locale
+
+```sh
+make setup
+```
+
+Il comando scarica Typst 0.15.1 in `.tools/` (Linux o macOS, x86_64 o ARM64).
+`make build` e `make watch` eseguono automaticamente il binario locale.
 
 ## Compilazione
 

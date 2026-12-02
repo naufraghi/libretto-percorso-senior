@@ -217,7 +217,13 @@
   width: 100%,
   align(center)[
     #v(1fr)
-    #image("mappe-e-segnali.jpg", width: 85%)
+    #image(
+      "gdj-cowboys-8005806.svg",
+      width: 85%,
+      height: 10.5cm,
+      fit: "cover",
+      alt: "Sagome di escursionisti al tramonto",
+    )
     #v(1fr)
     #block(
       width: 100%,
@@ -456,6 +462,7 @@ Benvenutə nel Percorso Senior! Questo taccuino è pensato per accompagnarti pas
 
 Qui trovi le fonti ufficiali dei contenuti richiamati nel taccuino, per approfondire direttamente i documenti originali.
 
+- *Illustrazione di copertina:* GDJ, [Cowboys silhouette, sunset hike](https://pixabay.com/vectors/cowboys-silhouette-sunset-hike-8005806/) (Pixabay Content License).
 - *WOSM – Organizzazione Mondiale dello Scoutismo* (#link("https://www.scout.org")[scout.org]): #emph[Costituzione del Movimento Scout Mondiale], cap. I (definizione, scopo, principi e metodo, formulazione adottata dalla 26ª Conferenza Mondiale, Montreal 1977); #emph[Fundamental Principles] (World Scout Bureau, 1992): i tre principi – Dovere verso Dio, verso gli altri e verso sé stessi – con le relative definizioni.
 - *WOSM – GPS Handbook* (#link("https://gps.scout.org")[gps.scout.org]): capitolo «Section Methods» con gli elementi del metodo scout nella formulazione internazionale attuale.
 - *WAGGGS – Associazione Mondiale Guide ed Esploratrici* (#link("https://www.wagggs.org/en/about-us/our-history/original-promise-and-law")[wagggs.org]): pagina #emph[The Original Promise and Law] con la Promessa originale e la Legge delle Guide in 10 punti.
