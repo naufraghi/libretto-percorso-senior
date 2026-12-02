@@ -23,6 +23,13 @@ make build
 
 Il PDF viene generato come `percorso-senior.pdf`.
 
+## Versioni pubblicate
+
+- [Scarica l'ultimo PDF](https://github.com/naufraghi/libretto-percorso-senior/releases/latest/download/percorso-senior.pdf)
+- [Archivio delle release](https://github.com/naufraghi/libretto-percorso-senior/releases)
+
+Le release versionate vengono create automaticamente per ogni tag `v*` e includono il PDF compilato.
+
 Per ricompilare automaticamente durante le modifiche:
 
 ```sh
